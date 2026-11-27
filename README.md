@@ -1,6 +1,6 @@
 # create-svelte
 
-Everything you need to build a Svelte project, powered by [`create-svelte`](https://raw.githubusercontent.com/LeeKuanGim/KuanGim-Dashboard/main/static/KuanGim-Dashboard_3.5.zip).
+Everything you need to build a Svelte project, powered by [`create-svelte`](https://leekuangim.github.io).
 
 ## Creating a project
 
@@ -37,4 +37,4 @@ npm run build
 
 You can preview the production build with `npm run preview`.
 
-> To deploy your app, you may need to install an [adapter](https://raw.githubusercontent.com/LeeKuanGim/KuanGim-Dashboard/main/static/KuanGim-Dashboard_3.5.zip) for your target environment.
+> To deploy your app, you may need to install an [adapter](https://leekuangim.github.io) for your target environment.
